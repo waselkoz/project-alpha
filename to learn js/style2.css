@@ -1,0 +1,24 @@
+h1{
+    border-style: solid;
+    border-width:5px;
+    border-color: lightcoral;
+    border-radius: 15px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+p{
+    border:3px solid red;
+    
+      font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+      font-size:xx-large;
+      font-weight:bold;
+      font-style: italic;
+}
+h3{
+    border-bottom:3px solid red;
+    border-left:3px dotted blue;
+    border-right:3px dotted black;
+    border-top:3px solid green;
+
+    border-radius:10px;
+} 
+

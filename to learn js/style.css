@@ -1,0 +1,16 @@
+body{
+
+    background-color: black;
+}
+h1{
+color: aliceblue;
+}
+p{
+    color: hsl(16,54%,43%);
+}
+.odd{
+    color: #ff000f;
+}
+.even{
+    color: rgb(50, 168, 82);
+}

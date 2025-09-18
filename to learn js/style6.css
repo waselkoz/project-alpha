@@ -1,0 +1,42 @@
+*{
+ box-sizing: border-box;
+}
+.container{
+    background-color: grey;
+    height:100vh;
+
+}
+.box{
+    background-color: aliceblue;
+    border: 2px solid;
+    padding: 25px;
+    width: 50%;
+    height: auto;
+    float: left;
+ text-align: center;
+    
+    min-height: 50%;
+}
+#bix1{
+    width: 200px;
+    height: 200px;
+    background-color: blue;
+    position: relative;
+    right: 0%;
+    
+}
+#bax1{
+    width: 200px;
+    height: 200px;
+    background-color: blue;
+    position: relative;
+    right:0;
+}
+#bax2{
+    width: 100px;
+    height: 100px;
+    background-color: lightseagreen;
+    position: absolute;
+    right:50px;
+    bottom: 50px;
+}
